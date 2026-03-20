@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coming Soon — Artisan Living</title>
+  <link rel="icon" href="https://img.icons8.com/fluency/48/armchair.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toast-container"></div>
+
+  <div class="min-h-screen flex items-center justify-center gradient-bg relative overflow-hidden">
+    <!-- Decorative -->
+    <div class="absolute w-96 h-96 bg-accent/20 rounded-full filter blur-[120px] -top-20 right-10"></div>
+    <div class="absolute w-72 h-72 bg-white/5 rounded-full filter blur-[80px] bottom-10 -left-10"></div>
+
+    <div class="text-center relative z-10 px-6 max-w-2xl mx-auto">
+      <a href="index.html" class="inline-flex items-center gap-3 text-2xl font-bold text-white no-underline mb-8">
+        <i class="fa-solid fa-couch text-accent text-3xl"></i>
+        Artisan<span class="text-accent">Living</span>
+      </a>
+
+      <h1 class="text-4xl lg:text-6xl font-900 text-white mb-4">Something Amazing<br>Is <span class="text-accent">Coming</span></h1>
+      <p class="text-white/50 text-lg mb-12">We're working on a brand new collection. Be the first to know when it drops.</p>
+
+      <!-- Countdown Timer -->
+      <div id="countdown-timer" class="flex justify-center gap-4 md:gap-6 mb-12">
+        <div class="countdown-box">
+          <span class="countdown-val" id="cd-days">00</span>
+          <span class="countdown-label">Days</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-val" id="cd-hours">00</span>
+          <span class="countdown-label">Hours</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-val" id="cd-minutes">00</span>
+          <span class="countdown-label">Minutes</span>
+        </div>
+        <div class="countdown-box">
+          <span class="countdown-val" id="cd-seconds">00</span>
+          <span class="countdown-label">Seconds</span>
+        </div>
+      </div>
+
+      <!-- Email Signup -->
+      <form data-toast-form data-toast-success="You're on the list! We'll notify you at launch." class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto mb-8">
+        <input type="email" placeholder="Enter your email" required class="flex-1 px-5 py-3.5 rounded-xl border-none outline-none font-medium text-primary text-sm">
+        <button type="submit" class="btn-primary !rounded-xl shrink-0"><i class="fa-solid fa-bell"></i> Notify Me</button>
+      </form>
+
+      <!-- Social -->
+      <div class="flex justify-center gap-4">
+        <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent text-white flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+        <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent text-white flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+        <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent text-white flex items-center justify-center transition"><i class="fa-brands fa-twitter text-sm"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

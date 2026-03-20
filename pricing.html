@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — Artisan Living</title>
+  <meta name="description" content="Flexible furniture membership plans. No hidden fees.">
+  <link rel="icon" href="https://img.icons8.com/fluency/48/armchair.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toast-container"></div>
+  <div class="mobile-overlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar glass">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-primary no-underline"><i class="fa-solid fa-couch text-accent text-2xl"></i><span>Artisan<span class="text-accent">Living</span></span></a>
+      <div class="nav-links flex items-center gap-8 text-sm font-medium">
+        <div class="dropdown">
+          <a href="#" class="nav-link text-primary hover:text-accent no-underline flex items-center gap-1">Home <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+          <div class="dropdown-menu">
+            <a href="index.html"><i class="fa-solid fa-house mr-2 text-accent"></i> Home v1</a>
+            <a href="index2.html"><i class="fa-solid fa-sparkles mr-2 text-accent"></i> Home v2</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link text-primary hover:text-accent no-underline">About</a>
+        <a href="services.html" class="nav-link text-primary hover:text-accent no-underline">Services</a>
+        <a href="pricing.html" class="nav-link active text-primary hover:text-accent no-underline">Pricing</a>
+        <a href="contact.html" class="nav-link text-primary hover:text-accent no-underline">Contact</a>
+        <div class="dropdown">
+          <a href="#" class="nav-link text-primary hover:text-accent no-underline flex items-center gap-1">Dashboard <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+          <div class="dropdown-menu">
+            <a href="user-dashboard.html"><i class="fa-solid fa-user mr-2 text-accent"></i> User Dashboard</a>
+            <a href="admin-dashboard.html"><i class="fa-solid fa-shield-halved mr-2 text-accent"></i> Admin Dashboard</a>
+          </div>
+        </div>
+        <a href="login.html" class="btn-primary !py-2.5 !px-6 !text-sm !rounded-lg"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+      </div>
+      <button id="rtl-toggle" class="hidden lg:flex items-center justify-center w-10 h-10 rounded-full border-2 border-secondary-dark text-primary hover:border-accent hover:text-accent transition ml-2"><i class="fa-solid fa-globe"></i></button>
+      <button class="mobile-menu-btn lg:hidden"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- BANNER -->
+  <section class="page-banner">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="breadcrumb mb-4"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right text-[10px]"></i> <span class="text-white">Pricing</span></div>
+      <h1 class="text-4xl lg:text-6xl font-900">Pricing Plans</h1>
+      <p class="text-white/60 text-lg mt-3">Flexible plans for every furniture need.</p>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="py-24 bg-secondary-light">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="text-center mb-16 fade-in">
+        <div class="section-tag mx-auto"><i class="fa-solid fa-tags"></i> Choose Your Plan</div>
+        <h2 class="text-4xl font-800 text-primary mt-4">Simple, Transparent Pricing</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 items-center stagger-children">
+        <div class="pricing-card hover-float">
+          <div class="w-14 h-14 bg-secondary rounded-2xl flex items-center justify-center mx-auto mb-6"><i class="fa-solid fa-seedling text-accent text-xl"></i></div>
+          <h3 class="text-xl font-bold text-primary">Starter</h3>
+          <p class="text-primary/50 text-sm mt-2 mb-6">For first-time buyers</p>
+          <div><span class="text-4xl font-900 text-primary">$29</span><span class="text-primary/40 text-sm">/mo</span></div>
+          <div class="divider mx-auto my-6"></div>
+          <ul class="text-left space-y-3 text-sm text-primary/70 mb-8">
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Standard Collection</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Free Standard Delivery</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> 1 Design Consultation</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Email Support</li>
+            <li class="flex items-center gap-3 text-primary/30"><i class="fa-solid fa-xmark"></i> Custom Designs</li>
+          </ul>
+          <button class="btn-accent-outline w-full justify-center" onclick="showToast('Starter plan selected!','success')">Get Started</button>
+        </div>
+        <div class="pricing-card featured hover-glow">
+          <div class="popular-badge">Most Popular</div>
+          <div class="w-14 h-14 bg-accent/20 rounded-2xl flex items-center justify-center mx-auto mb-6"><i class="fa-solid fa-crown text-accent text-xl"></i></div>
+          <h3 class="text-xl font-bold">Professional</h3>
+          <p class="text-white/50 text-sm mt-2 mb-6">Best for homeowners</p>
+          <div><span class="text-4xl font-900 text-accent">$79</span><span class="text-white/40 text-sm">/mo</span></div>
+          <div class="divider mx-auto my-6"></div>
+          <ul class="text-left space-y-3 text-sm text-white/70 mb-8">
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Full Collection Access</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> White-Glove Delivery</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> 3 Design Consultations</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Phone & Chat Support</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> 1 Custom Design/yr</li>
+          </ul>
+          <button class="btn-primary w-full justify-center" onclick="showToast('Professional plan selected!','success')">Get Started</button>
+        </div>
+        <div class="pricing-card hover-float">
+          <div class="w-14 h-14 bg-secondary rounded-2xl flex items-center justify-center mx-auto mb-6"><i class="fa-solid fa-building text-accent text-xl"></i></div>
+          <h3 class="text-xl font-bold text-primary">Enterprise</h3>
+          <p class="text-primary/50 text-sm mt-2 mb-6">For businesses</p>
+          <div><span class="text-4xl font-900 text-primary">$199</span><span class="text-primary/40 text-sm">/mo</span></div>
+          <div class="divider mx-auto my-6"></div>
+          <ul class="text-left space-y-3 text-sm text-primary/70 mb-8">
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Exclusive Collection</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Priority Delivery</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Unlimited Consultations</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Dedicated Manager</li>
+            <li class="flex items-center gap-3"><i class="fa-solid fa-check text-accent"></i> Unlimited Custom Designs</li>
+          </ul>
+          <button class="btn-accent-outline w-full justify-center" onclick="showToast('Enterprise plan selected!','success')">Contact Sales</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-24 bg-white">
+    <div class="max-w-3xl mx-auto px-6">
+      <div class="text-center mb-12 fade-in">
+        <div class="section-tag mx-auto"><i class="fa-solid fa-circle-question"></i> FAQ</div>
+        <h2 class="text-4xl font-800 text-primary mt-4">Frequently Asked Questions</h2>
+      </div>
+      <div class="fade-in">
+        <div class="accordion-item"><div class="accordion-header">Can I change my plan later? <i class="fa-solid fa-chevron-down"></i></div><div class="accordion-body"><div class="accordion-body-inner">Yes! Upgrade or downgrade anytime. Changes take effect at the next billing cycle.</div></div></div>
+        <div class="accordion-item"><div class="accordion-header">Is there a minimum commitment? <i class="fa-solid fa-chevron-down"></i></div><div class="accordion-body"><div class="accordion-body-inner">No contracts. All plans are month-to-month. Cancel anytime without penalties.</div></div></div>
+        <div class="accordion-item"><div class="accordion-header">What is white-glove delivery? <i class="fa-solid fa-chevron-down"></i></div><div class="accordion-body"><div class="accordion-body-inner">Professional handling: inside delivery, full assembly, packaging removal, and courtesy inspection.</div></div></div>
+        <div class="accordion-item"><div class="accordion-header">Do you offer refunds? <i class="fa-solid fa-chevron-down"></i></div><div class="accordion-body"><div class="accordion-body-inner">Yes, 30-day satisfaction guarantee with full refund including return shipping.</div></div></div>
+        <div class="accordion-item"><div class="accordion-header">Can I try furniture before buying? <i class="fa-solid fa-chevron-down"></i></div><div class="accordion-body"><div class="accordion-body-inner">Visit our showrooms in New York, LA, and London. Pro members get AR showroom access.</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div><a href="index.html" class="flex items-center gap-3 text-xl font-bold text-white no-underline mb-5"><i class="fa-solid fa-couch text-accent text-2xl"></i> Artisan<span class="text-accent">Living</span></a><p class="text-sm leading-relaxed">Premium handcrafted furniture for modern living.</p><div class="flex items-center gap-3 mt-6"><a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a><a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a><a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-twitter text-sm"></i></a></div></div>
+        <div><h4 class="text-white font-bold text-lg mb-5">Quick Links</h4><ul class="space-y-3 text-sm"><li><a href="about.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>About</a></li><li><a href="services.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Products</a></li><li><a href="pricing.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Pricing</a></li><li><a href="contact.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Contact</a></li></ul></div>
+        <div><h4 class="text-white font-bold text-lg mb-5">Support</h4><ul class="space-y-3 text-sm"><li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Shipping</a></li><li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Warranty</a></li><li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>FAQ</a></li></ul></div>
+        <div><h4 class="text-white font-bold text-lg mb-5">Contact</h4><ul class="space-y-4 text-sm"><li class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-accent mt-1"></i> 456 Artisan Blvd, NY 10012</li><li class="flex items-start gap-3"><i class="fa-solid fa-phone text-accent mt-1"></i> +1 (555) 234-5678</li><li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-accent mt-1"></i> hello@artisanliving.com</li></ul></div>
+      </div>
+      <div class="footer-bottom text-center text-sm"><p>&copy; 2026 Artisan<span class="text-accent">Living</span>. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Living — Premium Furniture E-Commerce</title>
+  <meta name="description" content="Discover premium handcrafted furniture for modern living. Artisan Living offers curated collections of sofas, dining, bedroom, and office furniture.">
+  <link rel="icon" href="https://img.icons8.com/fluency/48/armchair.png" type="image/png">
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <!-- FontAwesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== TOAST CONTAINER ===== -->
+  <div class="toast-container"></div>
+
+  <!-- ===== MOBILE OVERLAY ===== -->
+  <div class="mobile-overlay"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar glass">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-primary no-underline">
+        <i class="fa-solid fa-couch text-accent text-2xl"></i>
+        <span>Artisan<span class="text-accent">Living</span></span>
+      </a>
+
+      <!-- Nav Links -->
+      <div class="nav-links flex items-center gap-8 text-sm font-medium">
+        <div class="dropdown">
+          <a href="#" class="nav-link active text-primary hover:text-accent no-underline flex items-center gap-1">
+            Home <i class="fa-solid fa-chevron-down text-[10px]"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="index.html"><i class="fa-solid fa-house mr-2 text-accent"></i> Home v1</a>
+            <a href="index2.html"><i class="fa-solid fa-sparkles mr-2 text-accent"></i> Home v2</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link text-primary hover:text-accent no-underline">About</a>
+        <a href="services.html" class="nav-link text-primary hover:text-accent no-underline">Services</a>
+        <a href="pricing.html" class="nav-link text-primary hover:text-accent no-underline">Pricing</a>
+        <a href="contact.html" class="nav-link text-primary hover:text-accent no-underline">Contact</a>
+        <div class="dropdown">
+          <a href="#" class="nav-link text-primary hover:text-accent no-underline flex items-center gap-1">
+            Dashboard <i class="fa-solid fa-chevron-down text-[10px]"></i>
+          </a>
+          <div class="dropdown-menu">
+            <a href="user-dashboard.html"><i class="fa-solid fa-user mr-2 text-accent"></i> User Dashboard</a>
+            <a href="admin-dashboard.html"><i class="fa-solid fa-shield-halved mr-2 text-accent"></i> Admin Dashboard</a>
+          </div>
+        </div>
+        <a href="login.html" class="btn-primary !py-2.5 !px-6 !text-sm !rounded-lg">
+          <i class="fa-solid fa-right-to-bracket"></i> Login
+        </a>
+      </div>
+
+      <!-- RTL Toggle -->
+      <button id="rtl-toggle" class="hidden lg:flex items-center justify-center w-10 h-10 rounded-full border-2 border-secondary-dark text-primary hover:border-accent hover:text-accent transition ml-2" title="Toggle RTL/LTR">
+        <i class="fa-solid fa-globe"></i>
+      </button>
+
+      <!-- Mobile Menu Button -->
+      <button class="mobile-menu-btn lg:hidden">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero-section bg-secondary">
+    <!-- Parallax Shapes -->
+    <div class="parallax-shape shape-1"></div>
+    <div class="parallax-shape shape-2"></div>
+    <div class="parallax-shape shape-3"></div>
+
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center relative z-10">
+      <!-- Left Content -->
+      <div class="fade-in">
+        <div class="section-tag mb-4">
+          <span class="pulse-dot"></span> New Collection 2026
+        </div>
+        <h1 class="text-5xl lg:text-7xl font-900 leading-tight text-primary mb-6">
+          Craft Your<br>
+          <span class="gradient-text">Dream Space</span>
+        </h1>
+        <p class="text-lg text-primary/60 mb-8 max-w-xl leading-relaxed">
+          Discover handcrafted furniture that blends timeless elegance with modern comfort. Each piece tells a story of superior craftsmanship and sustainable design.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="services.html" class="btn-primary">
+            <i class="fa-solid fa-bag-shopping"></i> Shop Collection
+          </a>
+          <a href="about.html" class="btn-outline">
+            <i class="fa-solid fa-play"></i> Our Story
+          </a>
+        </div>
+        <!-- Trust Badges -->
+        <div class="flex items-center gap-6 mt-10">
+          <div class="flex -space-x-3">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Customer">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Customer">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" class="w-10 h-10 rounded-full border-2 border-white object-cover" alt="Customer">
+            <div class="w-10 h-10 rounded-full bg-accent text-white text-xs font-bold flex items-center justify-center border-2 border-white">2K+</div>
+          </div>
+          <div>
+            <div class="flex items-center gap-1 text-accent">
+              <i class="fa-solid fa-star text-sm"></i>
+              <i class="fa-solid fa-star text-sm"></i>
+              <i class="fa-solid fa-star text-sm"></i>
+              <i class="fa-solid fa-star text-sm"></i>
+              <i class="fa-solid fa-star text-sm"></i>
+            </div>
+            <p class="text-xs text-primary/50 mt-1">Loved by 2,000+ customers</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Image -->
+      <div class="slide-right relative">
+        <div class="relative rounded-3xl overflow-hidden shadow-2xl">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=700&h=800&fit=crop" alt="Premium Furniture" class="w-full h-[520px] object-cover">
+          <div class="absolute bottom-6 left-6 right-6 glass rounded-2xl p-5 flex items-center gap-4">
+            <div class="w-14 h-14 bg-accent/10 rounded-xl flex items-center justify-center shrink-0">
+              <i class="fa-solid fa-truck-fast text-accent text-xl"></i>
+            </div>
+            <div>
+              <p class="text-sm font-semibold text-primary">Free Delivery Worldwide</p>
+              <p class="text-xs text-primary/50">On orders above $500</p>
+            </div>
+          </div>
+        </div>
+        <!-- Floating badge -->
+        <div class="absolute -top-6 -right-4 lg:-right-8 glass-card p-4 flex items-center gap-3 hover-float">
+          <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center">
+            <i class="fa-solid fa-leaf text-green-600 text-lg"></i>
+          </div>
+          <div>
+            <p class="text-sm font-bold text-primary">Eco Friendly</p>
+            <p class="text-xs text-primary/50">Sustainable Materials</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== STATS SECTION ===== -->
+  <section class="py-20 bg-primary text-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 text-center stagger-children">
+        <div>
+          <div class="counter-value" data-count="10000" data-suffix="+">0</div>
+          <p class="mt-2 text-white/60 font-medium">Happy Customers</p>
+        </div>
+        <div>
+          <div class="counter-value" data-count="2500" data-suffix="+">0</div>
+          <p class="mt-2 text-white/60 font-medium">Products Sold</p>
+        </div>
+        <div>
+          <div class="counter-value" data-count="15" data-suffix="">0</div>
+          <p class="mt-2 text-white/60 font-medium">Years Experience</p>
+        </div>
+        <div>
+          <div class="counter-value" data-count="50" data-suffix="+">0</div>
+          <p class="mt-2 text-white/60 font-medium">Countries Served</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATEGORIES ===== -->
+  <section class="py-24 bg-secondary-light">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16 fade-in">
+        <div class="section-tag mx-auto"><i class="fa-solid fa-layer-group"></i> Categories</div>
+        <h2 class="text-4xl lg:text-5xl font-800 text-primary mt-4">Shop by Room</h2>
+        <p class="text-primary/50 mt-4 max-w-xl mx-auto">Explore our curated furniture collections designed for every room in your home.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 stagger-children">
+        <div class="category-card hover-float">
+          <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&h=400&fit=crop" alt="Living Room">
+          <div class="category-overlay">
+            <h3 class="text-white text-xl font-bold">Living Room</h3>
+            <p class="text-white/70 text-sm mt-1">128 Products</p>
+          </div>
+        </div>
+        <div class="category-card hover-float">
+          <img src="https://images.unsplash.com/photo-1617325247661-675ab4b64ae2?w=500&h=400&fit=crop" alt="Bedroom">
+          <div class="category-overlay">
+            <h3 class="text-white text-xl font-bold">Bedroom</h3>
+            <p class="text-white/70 text-sm mt-1">96 Products</p>
+          </div>
+        </div>
+        <div class="category-card hover-float">
+          <img src="https://images.unsplash.com/photo-1615529328331-f8917597711f?w=500&h=400&fit=crop" alt="Dining">
+          <div class="category-overlay">
+            <h3 class="text-white text-xl font-bold">Dining</h3>
+            <p class="text-white/70 text-sm mt-1">74 Products</p>
+          </div>
+        </div>
+        <div class="category-card hover-float">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500&h=400&fit=crop" alt="Office">
+          <div class="category-overlay">
+            <h3 class="text-white text-xl font-bold">Office</h3>
+            <p class="text-white/70 text-sm mt-1">52 Products</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TRENDING PRODUCTS ===== -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-16 fade-in">
+        <div>
+          <div class="section-tag"><i class="fa-solid fa-fire"></i> Trending Now</div>
+          <h2 class="text-4xl lg:text-5xl font-800 text-primary mt-4">Featured Products</h2>
+        </div>
+        <a href="services.html" class="btn-accent-outline mt-4 md:mt-0 !py-2.5 !px-6 !text-sm">
+          View All <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-7 stagger-children">
+        <!-- Product 1 -->
+        <div class="product-card">
+          <span class="product-badge">New</span>
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=500&h=400&fit=crop" alt="Velvet Sofa" class="product-img">
+          </div>
+          <div class="product-actions">
+            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-cart-plus"></i></button>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-accent font-semibold uppercase tracking-wider">Sofas</p>
+            <h3 class="text-lg font-bold text-primary mt-1">Velvet Lounge Sofa</h3>
+            <div class="flex items-center justify-between mt-3">
+              <div>
+                <span class="text-xl font-800 text-accent">$1,299</span>
+                <span class="text-sm text-primary/40 line-through ml-2">$1,599</span>
+              </div>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs">
+                <i class="fa-solid fa-star"></i> 4.8
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 2 -->
+        <div class="product-card">
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500&h=400&fit=crop" alt="Oak Dining Table" class="product-img">
+          </div>
+          <div class="product-actions">
+            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-cart-plus"></i></button>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-accent font-semibold uppercase tracking-wider">Dining</p>
+            <h3 class="text-lg font-bold text-primary mt-1">Oak Dining Table</h3>
+            <div class="flex items-center justify-between mt-3">
+              <span class="text-xl font-800 text-accent">$899</span>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs">
+                <i class="fa-solid fa-star"></i> 4.9
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 3 -->
+        <div class="product-card">
+          <span class="product-badge">Sale</span>
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1555685812-4b943f1cb0eb?w=500&h=400&fit=crop" alt="Modern Bookshelf" class="product-img">
+          </div>
+          <div class="product-actions">
+            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-cart-plus"></i></button>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-accent font-semibold uppercase tracking-wider">Storage</p>
+            <h3 class="text-lg font-bold text-primary mt-1">Modern Bookshelf</h3>
+            <div class="flex items-center justify-between mt-3">
+              <div>
+                <span class="text-xl font-800 text-accent">$449</span>
+                <span class="text-sm text-primary/40 line-through ml-2">$599</span>
+              </div>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs">
+                <i class="fa-solid fa-star"></i> 4.6
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Product 4 -->
+        <div class="product-card">
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?w=500&h=400&fit=crop" alt="Accent Chair" class="product-img">
+          </div>
+          <div class="product-actions">
+            <button class="action-btn"><i class="fa-regular fa-heart"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-eye"></i></button>
+            <button class="action-btn"><i class="fa-solid fa-cart-plus"></i></button>
+          </div>
+          <div class="p-5">
+            <p class="text-xs text-accent font-semibold uppercase tracking-wider">Chairs</p>
+            <h3 class="text-lg font-bold text-primary mt-1">Accent Armchair</h3>
+            <div class="flex items-center justify-between mt-3">
+              <span class="text-xl font-800 text-accent">$749</span>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs">
+                <i class="fa-solid fa-star"></i> 4.7
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="py-24 bg-secondary">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+      <div class="slide-left">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=500&fit=crop" alt="Craftsmanship" class="rounded-2xl shadow-xl w-full object-cover h-[450px]">
+          <div class="absolute -bottom-6 -right-6 glass-card p-5 hover-glow">
+            <div class="flex items-center gap-3">
+              <div class="w-12 h-12 bg-accent rounded-xl flex items-center justify-center">
+                <i class="fa-solid fa-award text-white text-lg"></i>
+              </div>
+              <div>
+                <p class="text-2xl font-800 text-primary">15+</p>
+                <p class="text-xs text-primary/50">Years of Expertise</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="section-tag"><i class="fa-solid fa-gem"></i> Why Choose Us</div>
+        <h2 class="text-4xl lg:text-5xl font-800 text-primary mt-4 mb-6">Crafted With Passion & Precision</h2>
+        <p class="text-primary/55 mb-8 leading-relaxed">Every piece of furniture we create is a testament to our dedication to quality. From sustainably sourced materials to master artisan techniques passed down through generations.</p>
+        <div class="space-y-5">
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-recycle text-accent"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-primary text-lg">Sustainable Materials</h4>
+              <p class="text-primary/50 text-sm mt-1">Responsibly sourced wood and eco-friendly fabrics for a greener planet.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-hand-sparkles text-accent"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-primary text-lg">Handcrafted Excellence</h4>
+              <p class="text-primary/50 text-sm mt-1">Each piece is meticulously crafted by skilled artisans with decades of experience.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4">
+            <div class="w-12 h-12 bg-accent/10 rounded-xl flex items-center justify-center shrink-0 mt-1">
+              <i class="fa-solid fa-shield-halved text-accent"></i>
+            </div>
+            <div>
+              <h4 class="font-bold text-primary text-lg">Lifetime Warranty</h4>
+              <p class="text-primary/50 text-sm mt-1">We stand behind our furniture with a comprehensive lifetime warranty.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16 fade-in">
+        <div class="section-tag mx-auto"><i class="fa-solid fa-heart"></i> Testimonials</div>
+        <h2 class="text-4xl lg:text-5xl font-800 text-primary mt-4">What Our Customers Say</h2>
+      </div>
+      <div class="grid md:grid-cols-3 gap-8 stagger-children">
+        <div class="testimonial-card hover-float">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <div class="flex items-center gap-1 text-yellow-500 mb-4 pt-3">
+            <i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <p class="text-primary/60 leading-relaxed mb-6">"The quality of the walnut dining table exceeded all my expectations. It's become the centerpiece of our home. Truly artisan work."</p>
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face" alt="Sarah M." class="w-11 h-11 rounded-full object-cover">
+            <div>
+              <p class="font-bold text-primary text-sm">Sarah Mitchell</p>
+              <p class="text-xs text-primary/40">Interior Designer</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card hover-float">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <div class="flex items-center gap-1 text-yellow-500 mb-4 pt-3">
+            <i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i>
+          </div>
+          <p class="text-primary/60 leading-relaxed mb-6">"Outstanding customer service and the furniture arrived in perfect condition. The leather sofa is incredibly comfortable and stylish."</p>
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face" alt="James L." class="w-11 h-11 rounded-full object-cover">
+            <div>
+              <p class="font-bold text-primary text-sm">James Lawson</p>
+              <p class="text-xs text-primary/40">Architect</p>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card hover-float">
+          <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+          <div class="flex items-center gap-1 text-yellow-500 mb-4 pt-3">
+            <i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star text-sm"></i><i class="fa-solid fa-star-half-stroke text-sm"></i>
+          </div>
+          <p class="text-primary/60 leading-relaxed mb-6">"I've furnished my entire apartment with Artisan Living pieces. The modern minimalist aesthetic is exactly what I was looking for."</p>
+          <div class="flex items-center gap-3">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face" alt="Emily R." class="w-11 h-11 rounded-full object-cover">
+            <div>
+              <p class="font-bold text-primary text-sm">Emily Richardson</p>
+              <p class="text-xs text-primary/40">Homeowner</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA SECTION ===== -->
+  <section class="py-24 gradient-bg relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute w-96 h-96 bg-accent rounded-full filter blur-[100px] -top-20 -left-20"></div>
+      <div class="absolute w-72 h-72 bg-white rounded-full filter blur-[80px] bottom-0 right-10"></div>
+    </div>
+    <div class="max-w-4xl mx-auto px-6 text-center relative z-10 fade-in">
+      <h2 class="text-4xl lg:text-5xl font-800 text-white mb-6">Ready to Transform Your Space?</h2>
+      <p class="text-white/65 text-lg mb-10 max-w-2xl mx-auto leading-relaxed">Join thousands of happy homeowners who have elevated their living spaces with our premium furniture collections.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="services.html" class="btn-primary !bg-accent !text-white hover:!bg-accent-light">
+          <i class="fa-solid fa-bag-shopping"></i> Browse Collection
+        </a>
+        <a href="contact.html" class="btn-outline !border-white !text-white hover:!bg-white hover:!text-primary">
+          <i class="fa-solid fa-phone"></i> Contact Us
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <!-- Col 1 -->
+        <div>
+          <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-white no-underline mb-5">
+            <i class="fa-solid fa-couch text-accent text-2xl"></i>
+            Artisan<span class="text-accent">Living</span>
+          </a>
+          <p class="text-sm leading-relaxed">Premium handcrafted furniture for modern living. Sustainable, elegant, and built to last a lifetime.</p>
+          <div class="flex items-center gap-3 mt-6">
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-twitter text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-pinterest-p text-sm"></i></a>
+          </div>
+        </div>
+        <!-- Col 2 -->
+        <div>
+          <h4 class="text-white font-bold text-lg mb-5">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Our Products</a></li>
+            <li><a href="pricing.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Pricing</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Contact</a></li>
+            <li><a href="login.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>My Account</a></li>
+          </ul>
+        </div>
+        <!-- Col 3 -->
+        <div>
+          <h4 class="text-white font-bold text-lg mb-5">Customer Care</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Shipping & Returns</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Warranty Policy</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Care Instructions</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>FAQ</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Privacy Policy</a></li>
+          </ul>
+        </div>
+        <!-- Col 4 -->
+        <div>
+          <h4 class="text-white font-bold text-lg mb-5">Get In Touch</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-accent mt-1"></i> 456 Artisan Boulevard, New York, NY 10012</li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-phone text-accent mt-1"></i> +1 (555) 234-5678</li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-accent mt-1"></i> hello@artisanliving.com</li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-clock text-accent mt-1"></i> Mon - Sat: 9AM - 7PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-sm">
+        <p>&copy; 2026 Artisan<span class="text-accent">Living</span>. All rights reserved. Crafted with <i class="fa-solid fa-heart text-accent"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html>

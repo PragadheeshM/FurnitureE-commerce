@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Living — Modern Furniture Collection</title>
+  <meta name="description" content="Explore our modern furniture collection. Artisan Living brings handcrafted elegance to your home with sustainable, premium furniture designs.">
+  <link rel="icon" href="https://img.icons8.com/fluency/48/armchair.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="toast-container"></div>
+  <div class="mobile-overlay"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar glass">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-primary no-underline">
+        <i class="fa-solid fa-couch text-accent text-2xl"></i>
+        <span>Artisan<span class="text-accent">Living</span></span>
+      </a>
+      <div class="nav-links flex items-center gap-8 text-sm font-medium">
+        <div class="dropdown">
+          <a href="#" class="nav-link active text-primary hover:text-accent no-underline flex items-center gap-1">Home <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+          <div class="dropdown-menu">
+            <a href="index.html"><i class="fa-solid fa-house mr-2 text-accent"></i> Home v1</a>
+            <a href="index2.html"><i class="fa-solid fa-sparkles mr-2 text-accent"></i> Home v2</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link text-primary hover:text-accent no-underline">About</a>
+        <a href="services.html" class="nav-link text-primary hover:text-accent no-underline">Services</a>
+        <a href="pricing.html" class="nav-link text-primary hover:text-accent no-underline">Pricing</a>
+        <a href="contact.html" class="nav-link text-primary hover:text-accent no-underline">Contact</a>
+        <div class="dropdown">
+          <a href="#" class="nav-link text-primary hover:text-accent no-underline flex items-center gap-1">Dashboard <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+          <div class="dropdown-menu">
+            <a href="user-dashboard.html"><i class="fa-solid fa-user mr-2 text-accent"></i> User Dashboard</a>
+            <a href="admin-dashboard.html"><i class="fa-solid fa-shield-halved mr-2 text-accent"></i> Admin Dashboard</a>
+          </div>
+        </div>
+        <a href="login.html" class="btn-primary !py-2.5 !px-6 !text-sm !rounded-lg"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+      </div>
+      <button id="rtl-toggle" class="hidden lg:flex items-center justify-center w-10 h-10 rounded-full border-2 border-secondary-dark text-primary hover:border-accent hover:text-accent transition ml-2" title="Toggle RTL/LTR"><i class="fa-solid fa-globe"></i></button>
+      <button class="mobile-menu-btn lg:hidden"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO v2 — Split Layout ===== -->
+  <section class="min-h-screen flex items-center bg-secondary relative overflow-hidden pt-20">
+    <div class="absolute inset-0">
+      <div class="absolute w-[600px] h-[600px] bg-accent/20 rounded-full blur-[120px] -top-40 right-0"></div>
+      <div class="absolute w-[400px] h-[400px] bg-primary/10 rounded-full blur-[100px] bottom-0 -left-20"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-6 w-full relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <!-- Images Mosaic -->
+        <div class="slide-left order-2 lg:order-1">
+          <div class="grid grid-cols-2 gap-4">
+            <div class="space-y-4">
+              <div class="rounded-2xl overflow-hidden shadow-lg hover-float">
+                <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=400&h=350&fit=crop" alt="Living room setup" class="w-full h-56 object-cover">
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-lg hover-float">
+                <img src="https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=400&h=250&fit=crop" alt="Modern interior" class="w-full h-44 object-cover">
+              </div>
+            </div>
+            <div class="space-y-4 mt-12">
+              <div class="rounded-2xl overflow-hidden shadow-lg hover-float">
+                <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=400&h=250&fit=crop" alt="Elegant chair" class="w-full h-44 object-cover">
+              </div>
+              <div class="rounded-2xl overflow-hidden shadow-lg hover-float relative">
+                <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=400&h=350&fit=crop" alt="Cozy bedroom" class="w-full h-56 object-cover">
+                <div class="absolute inset-0 bg-accent/20 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300">
+                  <a href="services.html" class="w-16 h-16 bg-white rounded-full flex items-center justify-center shadow-lg">
+                    <i class="fa-solid fa-arrow-right text-accent text-xl"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Text Content -->
+        <div class="fade-in order-1 lg:order-2">
+          <div class="section-tag mb-4"><i class="fa-solid fa-sparkles"></i> Elevate Your Home</div>
+          <h1 class="text-5xl lg:text-6xl font-900 text-primary leading-tight mb-6">
+            Where Style<br>Meets <span class="gradient-text">Comfort</span>
+          </h1>
+          <p class="text-lg text-primary/55 mb-8 max-w-lg leading-relaxed">
+            Curated furniture collections that blend modern design with timeless craftsmanship. Transform any room into a masterpiece.
+          </p>
+          <div class="flex flex-wrap gap-4 mb-10">
+            <a href="services.html" class="btn-primary"><i class="fa-solid fa-bag-shopping"></i> Explore Shop</a>
+            <a href="contact.html" class="btn-accent-outline"><i class="fa-regular fa-calendar"></i> Book Consultation</a>
+          </div>
+          <!-- Features Row -->
+          <div class="grid grid-cols-3 gap-4">
+            <div class="glass-card p-4 text-center hover-glow">
+              <i class="fa-solid fa-truck-fast text-accent text-xl mb-2"></i>
+              <p class="text-xs font-semibold text-primary">Free Shipping</p>
+            </div>
+            <div class="glass-card p-4 text-center hover-glow">
+              <i class="fa-solid fa-rotate-left text-accent text-xl mb-2"></i>
+              <p class="text-xs font-semibold text-primary">30-Day Returns</p>
+            </div>
+            <div class="glass-card p-4 text-center hover-glow">
+              <i class="fa-solid fa-shield-halved text-accent text-xl mb-2"></i>
+              <p class="text-xs font-semibold text-primary">2-Year Warranty</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEW ARRIVALS ===== -->
+  <section class="py-24 bg-white">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="text-center mb-16 fade-in">
+        <div class="section-tag mx-auto"><i class="fa-solid fa-wand-magic-sparkles"></i> Just Arrived</div>
+        <h2 class="text-4xl lg:text-5xl font-800 text-primary mt-4">New Arrivals</h2>
+        <p class="text-primary/50 mt-4 max-w-xl mx-auto">Be the first to own our latest furniture designs, fresh from our artisan workshops.</p>
+      </div>
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 stagger-children">
+        <!-- Item 1 -->
+        <div class="group relative rounded-2xl overflow-hidden bg-secondary hover-float">
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&h=450&fit=crop" alt="Emerald Velvet Sofa" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-accent uppercase tracking-wider">Living Room</span>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs"><i class="fa-solid fa-star"></i> 4.9</div>
+            </div>
+            <h3 class="text-xl font-bold text-primary">Emerald Velvet Sofa</h3>
+            <p class="text-primary/50 text-sm mt-2">Luxurious 3-seater with deep emerald velvet upholstery and brass legs.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-2xl font-800 text-accent">$2,199</span>
+              <button class="btn-primary !py-2.5 !px-5 !text-sm" onclick="showToast('Added to cart!', 'success')"><i class="fa-solid fa-cart-plus"></i> Add</button>
+            </div>
+          </div>
+        </div>
+        <!-- Item 2 -->
+        <div class="group relative rounded-2xl overflow-hidden bg-secondary hover-float">
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=600&h=450&fit=crop" alt="Minimalist Floor Lamp" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-accent uppercase tracking-wider">Lighting</span>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs"><i class="fa-solid fa-star"></i> 4.7</div>
+            </div>
+            <h3 class="text-xl font-bold text-primary">Arc Floor Lamp</h3>
+            <p class="text-primary/50 text-sm mt-2">Sleek modern arc lamp with adjustable arm and warm LED illumination.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-2xl font-800 text-accent">$389</span>
+              <button class="btn-primary !py-2.5 !px-5 !text-sm" onclick="showToast('Added to cart!', 'success')"><i class="fa-solid fa-cart-plus"></i> Add</button>
+            </div>
+          </div>
+        </div>
+        <!-- Item 3 -->
+        <div class="group relative rounded-2xl overflow-hidden bg-secondary hover-float">
+          <div class="overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&h=450&fit=crop" alt="Walnut Coffee Table" class="w-full h-72 object-cover transition-transform duration-500 group-hover:scale-110">
+          </div>
+          <div class="p-6">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-xs font-semibold text-accent uppercase tracking-wider">Tables</span>
+              <div class="flex items-center gap-1 text-yellow-500 text-xs"><i class="fa-solid fa-star"></i> 4.8</div>
+            </div>
+            <h3 class="text-xl font-bold text-primary">Walnut Coffee Table</h3>
+            <p class="text-primary/50 text-sm mt-2">Hand-finished solid walnut with organic rounded edges and hidden storage.</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="text-2xl font-800 text-accent">$679</span>
+              <button class="btn-primary !py-2.5 !px-5 !text-sm" onclick="showToast('Added to cart!', 'success')"><i class="fa-solid fa-cart-plus"></i> Add</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BRAND STORY ===== -->
+  <section class="py-24 bg-secondary">
+    <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
+      <div class="fade-in">
+        <div class="section-tag"><i class="fa-solid fa-book-open"></i> Our Story</div>
+        <h2 class="text-4xl lg:text-5xl font-800 text-primary mt-4 mb-6">Born From a Love of Craft</h2>
+        <p class="text-primary/55 leading-relaxed mb-6">Founded in 2011 by a family of woodworkers, Artisan Living started in a small workshop with a simple belief: furniture should be beautiful, functional, and built to last generations.</p>
+        <p class="text-primary/55 leading-relaxed mb-8">Today, we collaborate with over 50 artisans worldwide, sourcing the finest materials from sustainable forests to bring you furniture that makes a statement without compromising the planet.</p>
+        <div class="flex items-center gap-8">
+          <div>
+            <p class="text-3xl font-800 text-accent">50+</p>
+            <p class="text-sm text-primary/50">Master Artisans</p>
+          </div>
+          <div class="w-px h-12 bg-primary/10"></div>
+          <div>
+            <p class="text-3xl font-800 text-accent">100%</p>
+            <p class="text-sm text-primary/50">Sustainable Wood</p>
+          </div>
+          <div class="w-px h-12 bg-primary/10"></div>
+          <div>
+            <p class="text-3xl font-800 text-accent">15yr</p>
+            <p class="text-sm text-primary/50">Average Lifespan</p>
+          </div>
+        </div>
+      </div>
+      <div class="slide-right">
+        <div class="relative">
+          <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=600&h=500&fit=crop" alt="Woodworking craftsman" class="rounded-2xl shadow-xl w-full h-[480px] object-cover">
+          <div class="absolute -bottom-6 -left-6 bg-accent text-white rounded-2xl p-6 shadow-xl">
+            <p class="text-3xl font-900">15+</p>
+            <p class="text-sm font-medium">Years of Excellence</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== NEWSLETTER ===== -->
+  <section class="py-20 gradient-bg relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10">
+      <div class="absolute w-80 h-80 bg-accent rounded-full blur-[100px] top-0 left-1/4"></div>
+    </div>
+    <div class="max-w-3xl mx-auto px-6 text-center relative z-10 fade-in">
+      <h2 class="text-3xl lg:text-4xl font-800 text-white mb-4">Stay in the Loop</h2>
+      <p class="text-white/60 mb-8">Subscribe to our newsletter for exclusive offers, new arrivals, and design inspiration.</p>
+      <form data-toast-form data-toast-success="You're subscribed! Welcome to the family." class="flex flex-col sm:flex-row gap-3 max-w-lg mx-auto">
+        <input type="email" placeholder="Enter your email address" required class="flex-1 px-5 py-3.5 rounded-xl border-none outline-none font-medium text-primary text-sm">
+        <button type="submit" class="btn-primary !rounded-xl shrink-0"><i class="fa-solid fa-paper-plane"></i> Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div>
+          <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-white no-underline mb-5">
+            <i class="fa-solid fa-couch text-accent text-2xl"></i> Artisan<span class="text-accent">Living</span>
+          </a>
+          <p class="text-sm leading-relaxed">Premium handcrafted furniture for modern living. Sustainable, elegant, and built to last a lifetime.</p>
+          <div class="flex items-center gap-3 mt-6">
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-twitter text-sm"></i></a>
+            <a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-pinterest-p text-sm"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-lg mb-5">Quick Links</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>About Us</a></li>
+            <li><a href="services.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Our Products</a></li>
+            <li><a href="pricing.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Pricing</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-lg mb-5">Customer Care</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Shipping & Returns</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Warranty Policy</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Care Instructions</a></li>
+            <li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-bold text-lg mb-5">Get In Touch</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-accent mt-1"></i> 456 Artisan Boulevard, New York, NY 10012</li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-phone text-accent mt-1"></i> +1 (555) 234-5678</li>
+            <li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-accent mt-1"></i> hello@artisanliving.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom text-center text-sm">
+        <p>&copy; 2026 Artisan<span class="text-accent">Living</span>. All rights reserved. Crafted with <i class="fa-solid fa-heart text-accent"></i></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

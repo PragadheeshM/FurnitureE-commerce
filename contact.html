@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Artisan Living</title>
+  <meta name="description" content="Get in touch with Artisan Living. Visit our showroom, call us, or send a message.">
+  <link rel="icon" href="https://img.icons8.com/fluency/48/armchair.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="toast-container"></div>
+  <div class="mobile-overlay"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar glass">
+    <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3 text-xl font-bold text-primary no-underline"><i class="fa-solid fa-couch text-accent text-2xl"></i><span>Artisan<span class="text-accent">Living</span></span></a>
+      <div class="nav-links flex items-center gap-8 text-sm font-medium">
+        <div class="dropdown">
+          <a href="#" class="nav-link text-primary hover:text-accent no-underline flex items-center gap-1">Home <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+          <div class="dropdown-menu">
+            <a href="index.html"><i class="fa-solid fa-house mr-2 text-accent"></i> Home v1</a>
+            <a href="index2.html"><i class="fa-solid fa-sparkles mr-2 text-accent"></i> Home v2</a>
+          </div>
+        </div>
+        <a href="about.html" class="nav-link text-primary hover:text-accent no-underline">About</a>
+        <a href="services.html" class="nav-link text-primary hover:text-accent no-underline">Services</a>
+        <a href="pricing.html" class="nav-link text-primary hover:text-accent no-underline">Pricing</a>
+        <a href="contact.html" class="nav-link active text-primary hover:text-accent no-underline">Contact</a>
+        <div class="dropdown">
+          <a href="#" class="nav-link text-primary hover:text-accent no-underline flex items-center gap-1">Dashboard <i class="fa-solid fa-chevron-down text-[10px]"></i></a>
+          <div class="dropdown-menu">
+            <a href="user-dashboard.html"><i class="fa-solid fa-user mr-2 text-accent"></i> User Dashboard</a>
+            <a href="admin-dashboard.html"><i class="fa-solid fa-shield-halved mr-2 text-accent"></i> Admin Dashboard</a>
+          </div>
+        </div>
+        <a href="login.html" class="btn-primary !py-2.5 !px-6 !text-sm !rounded-lg"><i class="fa-solid fa-right-to-bracket"></i> Login</a>
+      </div>
+      <button id="rtl-toggle" class="hidden lg:flex items-center justify-center w-10 h-10 rounded-full border-2 border-secondary-dark text-primary hover:border-accent hover:text-accent transition ml-2"><i class="fa-solid fa-globe"></i></button>
+      <button class="mobile-menu-btn lg:hidden"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <!-- BANNER -->
+  <section class="page-banner">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="breadcrumb mb-4"><a href="index.html">Home</a> <i class="fa-solid fa-chevron-right text-[10px]"></i> <span class="text-white">Contact</span></div>
+      <h1 class="text-4xl lg:text-6xl font-900">Contact Us</h1>
+      <p class="text-white/60 text-lg mt-3">We'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT CARDS -->
+  <section class="py-24 bg-secondary-light">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-3 gap-8 mb-20 stagger-children">
+        <div class="glass-card p-8 text-center hover-float hover-glow">
+          <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-5"><i class="fa-solid fa-location-dot text-accent text-2xl"></i></div>
+          <h3 class="text-lg font-bold text-primary mb-2">Visit Our Showroom</h3>
+          <p class="text-primary/50 text-sm">456 Artisan Boulevard<br>New York, NY 10012</p>
+        </div>
+        <div class="glass-card p-8 text-center hover-float hover-glow">
+          <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-5"><i class="fa-solid fa-phone text-accent text-2xl"></i></div>
+          <h3 class="text-lg font-bold text-primary mb-2">Call Us</h3>
+          <p class="text-primary/50 text-sm">+1 (555) 234-5678<br>Mon - Sat, 9AM - 7PM</p>
+        </div>
+        <div class="glass-card p-8 text-center hover-float hover-glow">
+          <div class="w-16 h-16 bg-accent/10 rounded-2xl flex items-center justify-center mx-auto mb-5"><i class="fa-solid fa-envelope text-accent text-2xl"></i></div>
+          <h3 class="text-lg font-bold text-primary mb-2">Email Us</h3>
+          <p class="text-primary/50 text-sm">hello@artisanliving.com<br>support@artisanliving.com</p>
+        </div>
+      </div>
+
+      <!-- FORM + IMAGE -->
+      <div class="grid lg:grid-cols-2 gap-12 items-start">
+        <div class="fade-in">
+          <h2 class="text-3xl font-800 text-primary mb-2">Send Us a Message</h2>
+          <p class="text-primary/50 mb-8">Fill out the form and our team will get back to you within 24 hours.</p>
+          <form data-toast-form data-toast-success="Message sent! We'll get back to you soon." class="space-y-5">
+            <div class="grid md:grid-cols-2 gap-5">
+              <div>
+                <label class="text-sm font-semibold text-primary mb-1 block">First Name</label>
+                <input type="text" class="form-input" placeholder="John" required>
+              </div>
+              <div>
+                <label class="text-sm font-semibold text-primary mb-1 block">Last Name</label>
+                <input type="text" class="form-input" placeholder="Doe" required>
+              </div>
+            </div>
+            <div>
+              <label class="text-sm font-semibold text-primary mb-1 block">Email</label>
+              <input type="email" class="form-input" placeholder="john@example.com" required>
+            </div>
+            <div>
+              <label class="text-sm font-semibold text-primary mb-1 block">Subject</label>
+              <input type="text" class="form-input" placeholder="Custom furniture inquiry">
+            </div>
+            <div>
+              <label class="text-sm font-semibold text-primary mb-1 block">Message</label>
+              <textarea class="form-input" placeholder="Tell us about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          </form>
+        </div>
+        <div class="slide-right">
+          <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&h=450&fit=crop" alt="Showroom" class="rounded-2xl shadow-xl w-full h-80 object-cover mb-6">
+          <div class="bg-primary text-white rounded-2xl p-6">
+            <h4 class="font-bold text-lg mb-3"><i class="fa-solid fa-clock text-accent mr-2"></i>Business Hours</h4>
+            <div class="space-y-2 text-sm text-white/70">
+              <div class="flex justify-between"><span>Monday - Friday</span><span class="text-accent">9:00 AM - 7:00 PM</span></div>
+              <div class="flex justify-between"><span>Saturday</span><span class="text-accent">10:00 AM - 5:00 PM</span></div>
+              <div class="flex justify-between"><span>Sunday</span><span class="text-white/40">Closed</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP -->
+  <section class="fade-in">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3023.9!2d-73.99!3d40.72!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQzJzEyLjAiTiA3M8KwNTknMjQuMCJX!5e0!3m2!1sen!2sus!4v1" class="w-full h-96 border-0 map-grayscale" allowfullscreen loading="lazy" title="Our Location"></iframe>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12">
+        <div><a href="index.html" class="flex items-center gap-3 text-xl font-bold text-white no-underline mb-5"><i class="fa-solid fa-couch text-accent text-2xl"></i> Artisan<span class="text-accent">Living</span></a><p class="text-sm leading-relaxed">Premium handcrafted furniture for modern living.</p><div class="flex items-center gap-3 mt-6"><a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a><a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a><a href="#" class="w-10 h-10 rounded-full bg-white/10 hover:bg-accent flex items-center justify-center transition"><i class="fa-brands fa-twitter text-sm"></i></a></div></div>
+        <div><h4 class="text-white font-bold text-lg mb-5">Quick Links</h4><ul class="space-y-3 text-sm"><li><a href="about.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>About</a></li><li><a href="services.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Products</a></li><li><a href="pricing.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Pricing</a></li><li><a href="contact.html"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Contact</a></li></ul></div>
+        <div><h4 class="text-white font-bold text-lg mb-5">Support</h4><ul class="space-y-3 text-sm"><li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Shipping</a></li><li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>Warranty</a></li><li><a href="#"><i class="fa-solid fa-chevron-right text-accent text-xs mr-2"></i>FAQ</a></li></ul></div>
+        <div><h4 class="text-white font-bold text-lg mb-5">Contact</h4><ul class="space-y-4 text-sm"><li class="flex items-start gap-3"><i class="fa-solid fa-location-dot text-accent mt-1"></i> 456 Artisan Blvd, NY</li><li class="flex items-start gap-3"><i class="fa-solid fa-phone text-accent mt-1"></i> +1 (555) 234-5678</li><li class="flex items-start gap-3"><i class="fa-solid fa-envelope text-accent mt-1"></i> hello@artisanliving.com</li></ul></div>
+      </div>
+      <div class="footer-bottom text-center text-sm"><p>&copy; 2026 Artisan<span class="text-accent">Living</span>. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

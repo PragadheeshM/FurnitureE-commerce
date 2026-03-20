@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 — Page Not Found | Artisan Living</title>
+  <link rel="icon" href="https://img.icons8.com/fluency/48/armchair.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="tailwind-config.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="min-h-screen flex items-center justify-center bg-secondary relative overflow-hidden">
+    <!-- Decorative shapes -->
+    <div class="absolute w-96 h-96 bg-accent/15 rounded-full filter blur-[120px] -top-20 -right-20"></div>
+    <div class="absolute w-72 h-72 bg-primary/10 rounded-full filter blur-[100px] bottom-0 -left-10"></div>
+
+    <div class="text-center relative z-10 px-6">
+      <div class="error-404">404</div>
+      <h1 class="text-3xl lg:text-4xl font-800 text-primary mt-4 mb-3">Page Not Found</h1>
+      <p class="text-primary/50 text-lg mb-8 max-w-md mx-auto">Oops! The page you're looking for seems to have moved or doesn't exist. Let's get you back on track.</p>
+      <div class="flex flex-wrap justify-center gap-4">
+        <a href="index.html" class="btn-primary"><i class="fa-solid fa-house"></i> Back to Home</a>
+        <a href="contact.html" class="btn-outline"><i class="fa-solid fa-headset"></i> Contact Support</a>
+      </div>
+      <div class="mt-12 flex justify-center gap-8 text-primary/30">
+        <i class="fa-solid fa-couch text-4xl"></i>
+        <i class="fa-solid fa-chair text-4xl spin-slow"></i>
+        <i class="fa-solid fa-bed text-4xl"></i>
+      </div>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
