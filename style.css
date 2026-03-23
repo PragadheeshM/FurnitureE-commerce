@@ -131,8 +131,8 @@ body {
 .dropdown-menu {
   position: absolute;
   top: 100%;
-  left: 50%;
-  transform: translateX(-50%) translateY(10px);
+  left: 0;
+  transform: translateY(10px);
   min-width: 220px;
   background: rgba(255,255,255,0.95);
   backdrop-filter: blur(16px);
@@ -146,10 +146,15 @@ body {
   border: 1px solid rgba(200,149,90,0.15);
 }
 
+.nav-links > .dropdown:last-of-type .dropdown-menu {
+  left: auto;
+  right: 0;
+}
+
 .dropdown:hover .dropdown-menu {
   opacity: 1;
   visibility: visible;
-  transform: translateX(-50%) translateY(4px);
+  transform: translateY(4px);
 }
 
 .dropdown-menu a {
@@ -676,6 +681,7 @@ body {
   justify-content: center;
   position: relative;
   overflow: hidden;
+  padding: 24px;
 }
 
 .auth-page .auth-bg {
@@ -711,6 +717,13 @@ body {
   max-width: 460px;
   box-shadow: 0 16px 60px rgba(0,0,0,0.25);
   color: var(--white);
+}
+
+@media (max-width: 640px) {
+  .auth-card {
+    padding: 36px 24px;
+    border-radius: var(--radius-lg);
+  }
 }
 
 .auth-card input {
@@ -988,6 +1001,7 @@ body {
     height: 100vh;
     background: var(--white);
     flex-direction: column;
+    align-items: flex-start !important;
     padding: 80px 30px 30px;
     box-shadow: var(--shadow-lg);
     transition: right 0.4s cubic-bezier(0.4, 0, 0.2, 1);
